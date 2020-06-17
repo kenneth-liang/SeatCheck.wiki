@@ -7,7 +7,7 @@
         email: "jorogan@gmail.com",
         first_name: 'Joe',
         last_name: 'Rogan',
-        revservations: [13],
+        reservations: [13],
         ratings: [8,16],
         favorites: [2,8]
       },
@@ -16,7 +16,7 @@
         email: "sasilverman@gmail.com",
         first_name: 'Sarah',
         last_name: 'Silverman',
-        revservations: [19],
+        reservations: [19],
         ratings: [3],
         favorites: [],
       }
@@ -127,7 +127,7 @@
         ambience: 2,
         value: 5,
         noise: "Loud",
-        review: "Want a place for cheap food. Conveiently located in the food court. Not the best, but they give you a lot. So it is worth it"
+        review: "Want a place for cheap food. Conveniently located in the food court. Not the best, but they give you a lot. So it is worth it"
       }
       ...
     }
