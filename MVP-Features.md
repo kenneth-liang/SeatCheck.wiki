@@ -10,10 +10,10 @@
 * Users/non-users can search for Restaurant on Seat Check
 * Users/non-users can visit a Restaurant's page and see their information 
 ### 4. Reservations (06/25/2020, 2 days)
-* Only Users (logged in) make reservations 
-* Users can cancel a reservation 24 hours before reserved date
+* Only Users (logged in) can make reservations 
+* Users can cancel a reservation 24 hours before the reserved date
 ### 5. Ratings/Reviews (06/30/2020, 1 day)
-* Users can only write a review and rate a restaurant when logged in
+* Users can only write a review and rating for a restaurant when logged in
 ### 6. Favorites/Bookmarks (07/01/2020, 2 days)
 * Users can favorite/bookmark a restaurant and will appear in their profile
 ### 7. Production README (07/03/2020, 0.5 days)
