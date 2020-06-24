@@ -19,7 +19,6 @@ The following routes, defined in App, will render components between NavBar and 
 * `/restaurants`
   * `RestaurantsIndex`
     * `RestaurantsIndexItem`
-  * `RestaurantsIndex`
 * `/restaurants/:restaurant_id`
   * `RestaurantComponent`
   * `ReserverationComponent`
