@@ -17,12 +17,12 @@
 ### ratings 
 * `GET /api/restaurants/:restaurant_id/ratings` - shows all ratings/reviews for a restaurant 
 * `POST /api/restaurants/:restaurant_id/ratings` - creates a rating/review for a restaurant
-* `DELETE /api/restaurants/:restaurant_id/ratings/:id` - deletes a rating/review for a restaurant
+* `DELETE /api/ratings/:id` - deletes a rating/review for a restaurant
 
 ### reservations 
 * `GET /api/restaurants/:restaurant_id/reservation` - shows reservation for a restaurant the user made
 * `POST /api/restaurants/:restaurant_id/reservation` - creates a reservation for a restaurant
-* `DELETE /api/restaurants/:restaurant_id/reservation/:id` - cancels a reservation for a restaurant 
+* `DELETE /api/reservation/:id` - cancels a reservation for a restaurant 
 
 ### favorites
 * `POST /api/restaurants/:restaurant_id/favorite` - favorites/bookmarks a restaurant 
