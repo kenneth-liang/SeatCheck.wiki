@@ -1,9 +1,9 @@
-Welcome to the SeatCheck wiki!
+Welcome to the Seat Check wiki!
 
 
 # SeatCheck Design Documents 
 
-SeatCheck live
+[Seat Check Live](https://seat-check.herokuapp.com/#/)
 
 * [MVP List](https://github.com/kenneth-liang/SeatCheck/wiki/MVP-Features)
 * [Schema](https://github.com/kenneth-liang/SeatCheck/wiki/Schema)
