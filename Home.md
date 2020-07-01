@@ -1,7 +1,7 @@
 Welcome to the Seat Check wiki!
 
 
-# SeatCheck Design Documents 
+# Seat Check Design Documents 
 
 [Seat Check Live](https://seat-check.herokuapp.com/#/)
 
